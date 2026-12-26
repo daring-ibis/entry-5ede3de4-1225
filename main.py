@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "I fade now: all evening you scrolled me dry, and my final 1% lights your flashlight hunt for my charger."
+LINE = "Dying at 1%, I shine once more — your flashlight, hunting for my charger."
 
 
 def main() -> None:
